@@ -1,0 +1,7 @@
+$ git branch -a -vv
+* bug-fix-revert                d0c122b [origin/bug-fix-revert] Revert "Fix typo in README"
+  bug-fix-typo                  551d76c Fix typo in README
+  main                          c152ed1 [origin/main] Fix typo in README
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert d0c122b Revert "Fix typo in README"
+  remotes/origin/main           c152ed1 Fix typo in README
